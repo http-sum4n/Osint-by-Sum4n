@@ -17,8 +17,8 @@ import os
 
 # ============ CONFIGURATION ============
 # Environment variables se read karo (Render pe env vars set karo)
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "0")
-ADMIN_IDS = [int(x) for x in os.environ.get("ADMIN_IDS", "0").split(",") if x.strip()]
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8211312550:AAGTfFq1Kv8COaCpo91IvY3Ot30Ks8tTtZk")
+ADMIN_IDS = [int(x) for x in os.environ.get("ADMIN_IDS", "6468714248").split(",") if x.strip()]
 API_URL = os.environ.get("API_URL", "https://dark-info.site/test/api.php?key=Demo&num={}")
 API_KEY = os.environ.get("API_KEY", "Demo")
 
